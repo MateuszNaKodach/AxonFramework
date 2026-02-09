@@ -70,6 +70,11 @@
             <groupId>org.reactivestreams</groupId>
             <artifactId>reactive-streams</artifactId>
         </dependency>
+        <dependency>
+            <groupId>io.github.domenicdev</groupId>
+            <artifactId>umadb-java-client</artifactId>
+            <version>0.3-SNAPSHOT</version>
+        </dependency>
         <!-- Other -->
         <dependency>
             <groupId>com.google.code.findbugs</groupId>
